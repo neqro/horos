@@ -25,6 +25,7 @@ Building in public for the Elysium Precompiles Hackathon
 
 - Landing + policy simulator: https://horos-vert.vercel.app
 - X: https://x.com/horosprotocol
+- Giveth: https://giveth.io/project/horos-policy-firewall-for-ai-trading-agents
 
 First user is our own agent, with real (small) money and rules it will
 actually hit. Receipts or it didn't happen.
