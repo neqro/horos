@@ -8,3 +8,5 @@
 - [ ] x402 risk API
 - [ ] Named-user case: own agent, small real capital, rules actually hit
 - [ ] Submission: live demo, receipts, tests, threat model, video
+- [ ] Multi-chain: EVM adapter (Base/Ethereum) after Elysium launch
+- [ ] Public-goods funding: Giveth project + future QF rounds
